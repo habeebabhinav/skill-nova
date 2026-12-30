@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Production build output
+frontend/dist/
+
+# Environment & secrets
+.env
+backend/.env
+frontend/.env
+
+# Local runtime database & logs
+backend/data/*.json
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

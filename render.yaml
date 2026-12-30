@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: skill-nova
+    runtime: node
+    plan: free
+    buildCommand: npm run render:build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGIN
+        value: "*"
+      # Optional: add MONGODB_URI for persistent MongoDB Atlas storage across restarts
+      # Optional: add GEMINI_API_KEY or OPENAI_API_KEY for external AI mode
