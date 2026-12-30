@@ -4,7 +4,7 @@
   "private": true,
   "description": "Skill Nova — Don't Just Learn More. Learn What You're Missing.",
   "scripts": {
-    "render:build": "npm --prefix frontend install && npm --prefix frontend run build && npm --prefix backend install",
+    "render:build": "npm --prefix frontend install --include=dev && npm --prefix frontend run build && npm --prefix backend install",
     "start": "npm --prefix backend start"
   }
 }
